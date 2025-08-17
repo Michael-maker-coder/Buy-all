@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Categories</title>
+  <link rel="icon" href="images/flogo1.png" id="favicon">
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-wrapper">
+      <a href="index.html"><div class="logo-container">
+        <img id="logo1" src="images/logo1.png" class="active-logo vibrating" alt="Logo 1">
+        <img id="logo2" src="images/logo2.png" class="vibrating" alt="Logo 2">
+      </div></a>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <h2 class="section-title">Categories</h2>
+
+    <a href="food.html" class="category-card-section" id="foodCard">
+      <span class="category-label">Food</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="clothes.html" class="category-card-section" id="clothesCard">
+      <span class="category-label">Clothes</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="cars.html" class="category-card-section" id="carsCard">
+      <span class="category-label">Cars</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="property.html" class="category-card-section" id="propertyCard">
+      <span class="category-label">Property</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="furniture.html" class="category-card-section" id="furnitureCard">
+      <span class="category-label">Furniture</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="electronics.html" class="category-card-section" id="electronicsCard">
+      <span>Electronics</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+
+    <a href="wholesale.html" class="category-card-section" id="wholesaleCard">
+      <span class="category-label">Wholesale</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="tickets.html" class="category-card-section" id="ticketsCard">
+      <span class="category-label">Tickets</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="books.html" class="category-card-section" id="booksCard">
+      <span class="category-label">Books</span>
+      <i class="fas fa-chevron-right"></i>
+    </a>
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="index.html" class="nav-item"><i class="fas fa-home"></i><span>HOME</span></a>
+    <a href="categories.html" class="nav-item active"><i class="fas fa-th-list"></i><span>CATEGORIES</span></a>
+    <a href="search.html" class="nav-item"><i class="fas fa-search"></i><span>SEARCH</span></a>
+    <a href="profile.html" class="nav-item"><i class="fas fa-user"></i><span>YOU</span></a>
+  </nav>
+
+  <!-- AI Button -->
+<button id="aiButton" class="ai-btn"><i class="fas fa-robot"></i></button>
+
+<!-- AI Panel -->
+<div id="aiPanel" class="ai-panel">
+  <div class="ai-header">
+    <span>AI Shopping Assistant</span>
+    <button id="closeAiPanel" class="close-btn">&times;</button>
+  </div>
+  <div id="chatBody" class="chat-body">
+    <!-- Messages will appear here -->
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="userInput" placeholder="What are you looking for?" />
+    <button id="micBtn" class="icon-btn">
+      <!-- Google Mic Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24">
+        <path d="M480-480q-33 0-56.5-23.5T400-560v-240q0-33 23.5-56.5T480-880q33 0 56.5 23.5T560-800v240q0 33-23.5 56.5T480-480Zm-40 240v-85q-66-11-108-62t-42-118h60q0 50 35 85t85 35q50 0 85-35t35-85h60q0 67-42 118t-108 62v85h120v60H320v-60h120Z"/>
+      </svg>
+    </button>
+    <button id="sendBtn" class="icon-btn">➤</button>
+  </div>
+</div>
+
+  <script src="script/script.js"></script>
+</body>
+</html>

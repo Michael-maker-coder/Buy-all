@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Search</title>
+  <link rel="icon" href="images/flogo1.png" id="favicon">
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+    <!-- Logo with animated side lines -->
+    <div class="logo-wrapper">
+      <a href="index.html"><div class="logo-container">
+        <img id="logo1" src="images/logo1.png" class="active-logo vibrating" alt="Logo 1">
+        <img id="logo2" src="images/logo2.png" class="vibrating" alt="Logo 2">
+      </div></a>
+    </div>
+
+  </header>
+
+    <!-- SEARCH BAR -->
+    <section class="search-section">
+        <div class="search-bar-container">
+            <i class="fas fa-search"></i><input type="text" id="mainSearch" placeholder="Search for stores, deals, and more...">
+        </div>
+    </section>
+
+    <!-- TOP SEARCHES (hidden until click) -->
+    <section id="topSearches" class="top-searches hidden">
+        <div class="top-searches-header">
+            <span>Top Searches</span>
+            <span class="arrow-icon">↗</span>
+        </div>
+        <div class="top-searches-list">
+            <span>Luxury Clothes</span>
+            <span>50% Off Stores</span>
+            <span>Car Accessories</span>
+            <span>Organic Foods</span>
+            <span>Concert Tickets</span>
+        </div>
+    </section>
+
+    <!-- DISCOVERIES -->
+    <main id="discoveriesContainer">
+
+        <!-- TRENDING -->
+        <div class="discovery fade-in">
+            <h2>Suggested Stores For You</h2>
+            <div class="scroll-container">
+                <button class="scroll-btn left hidden">❮</button>
+                <div class="logo-row">
+                    <img src="images/superbalist.jpeg" alt="Store 1">
+                    <img src="images/makro.jpeg" alt="Store 2">
+                    <img src="images/adidas.png" alt="Store 3">
+                    <img src="images/puma.png" alt="Store 4">
+                    <img src="images/mrp.png" alt="Store 5">
+                    <img src="images/nike.png" alt="Store 6">
+                    <img src="images/bash.webp" alt="Store 7">
+                    <img src="images/nandos.png" alt="Store 8">
+                    <img src="images/webtickets.png" alt="Store 9">
+                    <img src="images/booksamillion.png" alt="Store 10">
+                    <img src="images/checkers.png" alt="Store 11">
+                    <img src="images/mrd.png" alt="Store 12">
+                </div>
+                <button class="scroll-btn right">❯</button>
+            </div>
+        </div>
+
+        <!-- HOT DEALS -->
+        <div class="discovery fade-in">
+            <h2>Explore Personalized Hot Deals</h2>
+            <div class="scroll-container">
+                <button class="scroll-btn left hidden">❮</button>
+                <div class="logo-row">
+                    <img src="images/shein.jpeg" alt="Store 1">
+                    <img src="images/shoprite.jpeg" alt="Store 2">
+                    <img src="images/loot.png" alt="Store 3">
+                    <img src="images/jetcost.png" alt="Store 4">
+                    <img src="images/flightfactory.png" alt="Store 5">
+                    <img src="images/cheapflights.png" alt="Store 6">
+                    <img src="images/incredible.png" alt="Store 7">
+                    <img src="images/temu.png" alt="Store 8">
+                    <img src="images/spur.jpg" alt="Store 1">
+                    <img src="images/picknpay.webp" alt="Store 2">
+                    <img src="images/woolworths.png" alt="Store 3">
+                    <img src="images/spar.webp" alt="Store 4">
+                </div>
+                <button class="scroll-btn right">❯</button>
+            </div>
+        </div>
+
+        <!-- MOST USED -->
+        <div class="discovery fade-in">
+            <h2>Explore Most Used Stores</h2>
+            <div class="scroll-container">
+                <button class="scroll-btn left hidden">❮</button>
+                <div class="logo-row">
+                    <img src="images/takealot.png" alt="Store 1">
+                    <img src="images/bash.webp" alt="Store 2">
+                    <img src="images/nike.png" alt="Store 3">
+                    <img src="images/mcd.png" alt="Store 4">
+                    <img src="images/ubereats.jpeg" alt="Store 5">
+                    <img src="images/superbalist.jpeg" alt="Store 6">
+                    <img src="images/adidas.png" alt="Store 7">
+                    <img src="images/weelee.png" alt="Store 8">
+                    <img src="images/webuycars.png" alt="Store 9">
+                    <img src="images/property1.png" alt="Store 10">
+                    <img src="images/shein.jpeg" alt="Store 11">
+                    <img src="images/temu.png" alt="Store 12">
+                </div>
+                <button class="scroll-btn right">❯</button>
+            </div>
+        </div>
+
+        <!-- NEW STORES -->
+        <div class="discovery fade-in">
+            <h2>Explore New Stores</h2>
+            <div class="scroll-container">
+                <button class="scroll-btn left hidden">❮</button>
+                <div class="logo-row">
+                    <img src="images/zulzi.png" alt="Store 1">
+                    <img src="images/yassir.png" alt="Store 2">
+                    <img src="images/zulily.png" alt="Store 3">
+                    <img src="images/punyete.png" alt="Store 4">
+                    <img src="images/galxboy.png" alt="Store 5">
+                    <img src="images/sidestep.png" alt="Store 6">
+                    <img src="images/studio88.webp" alt="Store 7">
+                    <img src="images/holidaylettings.png" alt="Store 8">
+                    <img src="images/zulzi.png" alt="Store 9">
+                    <img src="images/yassir.png" alt="Store 10">
+                </div>
+                <button class="scroll-btn right">❯</button>
+            </div>
+        </div>
+
+        <!-- TRENDING -->
+        <div class="discovery fade-in">
+            <h2>Explore Trending Stores</h2>
+            <div class="scroll-container">
+                <button class="scroll-btn left hidden">❮</button>
+                <div class="logo-row">
+                    <img src="images/superbalist.jpeg" alt="Store 1">
+                    <img src="images/makro.jpeg" alt="Store 2">
+                    <img src="images/adidas.png" alt="Store 3">
+                    <img src="images/puma.png" alt="Store 4">
+                </div>
+                <button class="scroll-btn right">❯</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- AI Button -->
+<button id="aiButton" class="ai-btn"><i class="fas fa-robot"></i></button>
+
+<!-- AI Panel -->
+<div id="aiPanel" class="ai-panel">
+  <div class="ai-header">
+    <span>AI Shopping Assistant</span>
+    <button id="closeAiPanel" class="close-btn">&times;</button>
+  </div>
+  <div id="chatBody" class="chat-body">
+    <!-- Messages will appear here -->
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="userInput" placeholder="What are you looking for?" />
+    <button id="micBtn" class="icon-btn">
+      <!-- Google Mic Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24">
+        <path d="M480-480q-33 0-56.5-23.5T400-560v-240q0-33 23.5-56.5T480-880q33 0 56.5 23.5T560-800v240q0 33-23.5 56.5T480-480Zm-40 240v-85q-66-11-108-62t-42-118h60q0 50 35 85t85 35q50 0 85-35t35-85h60q0 67-42 118t-108 62v85h120v60H320v-60h120Z"/>
+      </svg>
+    </button>
+    <button id="sendBtn" class="icon-btn">➤</button>
+  </div>
+</div>
+
+<!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+    <a href="index.html" class="nav-item"><i class="fas fa-home"></i><span>HOME</span></a>
+    <a href="categories.html" class="nav-item"><i class="fas fa-th-list"></i><span>CATEGORIES</span></a>
+    <a href="search.html" class="nav-item active"><i class="fas fa-search"></i><span>SEARCH</span></a>
+    <a href="profile.html" class="nav-item"><i class="fas fa-user"></i><span>YOU</span></a>
+    </nav>
+
+<script src="script/script.js"></script>
+</body>
+</html>

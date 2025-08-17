@@ -1,0 +1,29 @@
+version: "3.0"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+
+- intent: goodbye
+  examples: |
+    - bye
+    - thanks, bye
+    - come back soon
+
+- intent: find_store
+  examples: |
+    - I'm looking for luxury clothes
+    - show me electronics with 50% off
+    - where can I find affordable furniture
+    - stores selling organic food
+    - I want a fast food place
+    - delivery services for groceries
+    - luxury cars for sale
+    - clothing stores with sale
+    - where can I buy electronics
+    - I need a store for home appliances  
+    - find me a bookstore
+

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile</title>
+  <link rel="icon" href="images/flogo1.png" id="favicon">
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <main>
+  <!-- Add Brand Form -->
+  <section class="form-section" style="padding: 40px; background-color: #f4f4f4;">
+    <div class="back-link">
+      <a href="profile.html"><i class="fas fa-arrow-left"></i></a>
+    </div>
+    <h1 class="section-title">Add an unavailable store</h1>
+    <form class="brand-form" style="max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1); border: 5px solid green;">
+      <label for="brandName">Store Name</label>
+      <input type="text" id="brandName" name="brandName" required />
+
+      <label for="brandDesc">Store Description</label>
+      <textarea id="brandDesc" name="brandDesc" rows="4" required></textarea>
+
+      <label for="category">Category</label>
+      <select id="category" name="category" required>
+        <option value="">Select Category</option>
+        <option value="clothing">Food</option>
+        <option value="clothing">Clothing</option>
+        <option value="clothing">Automotive</option>
+        <option value="clothing">Real-Eastate</option>
+        <option value="electronics">Electronics</option>
+        <option value="automotive">Wholesale</option>
+        <option value="other">Tickets</option>
+        <option value="other">Books</option>
+      </select>
+
+      <label for="logoUpload">Upload Logo(Not required)</label>
+      <input type="file" id="logoUpload" name="logoUpload" accept="image/*"/>
+
+      <button type="submit" style="margin-top: 20px;">Submit Store</button>
+    </form>
+  </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="index.html" class="nav-item"><i class="fas fa-home"></i><span>HOME</span></a>
+    <a href="categories.html" class="nav-item"><i class="fas fa-th-list"></i><span>CATEGORIES</span></a>
+    <a href="search.html" class="nav-item"><i class="fas fa-search"></i><span>SEARCH</span></a>
+    <a href="profile.html" class="nav-item active"><i class="fas fa-user"></i><span>YOU</span></a>
+  </nav>
+
+</body>
+<script src="script/script.js"></script>
+</html>

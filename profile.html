@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile</title>
+  <link rel="icon" href="images/flogo1.png" id="favicon">
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  
+
+  <!-- Profile Content -->
+  <main class="profile-section">
+    <!-- User Info Placeholder -->
+    <div class="user-info">
+      <i class="fas fa-user-circle"></i>
+      <p>Welcome, Michael</p>
+    </div>
+
+    <!-- Profile Options -->
+    <ul class="profile-options">
+      <li><a href="#"><i class="fas fa-heart"></i>Favorite Stores</a></li>
+      <li><a href="addbrand.html"><i class="fas fa-plus-circle"></i>Add unavailable online stores</a></li>
+      <li><a href="#"><i class="fas fa-file-contract"></i>Terms & Conditions</a></li>
+      <li><a href="#"><i class="fas fa-circle-info"></i>About us</a></li>
+      <li><a href="#"><i class="fas fa-right-from-bracket"></i>Logout</a></li>
+    </ul>
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="index.html" class="nav-item"><i class="fas fa-home"></i><span>HOME</span></a>
+    <a href="categories.html" class="nav-item"><i class="fas fa-th-list"></i><span>CATEGORIES</span></a>
+    <a href="search.html" class="nav-item"><i class="fas fa-search"></i><span>SEARCH</span></a>
+    <a href="profile.html" class="nav-item active"><i class="fas fa-user"></i><span>YOU</span></a>
+  </nav>
+
+  <!-- AI Button -->
+<button id="aiButton" class="ai-btn"><i class="fas fa-robot"></i></button>
+
+<!-- AI Panel -->
+<div id="aiPanel" class="ai-panel">
+  <div class="ai-header">
+    <span class="panel-title">AI Shopping Assistant</span>
+    <button id="closeAiPanel" class="close-btn">&times;</button>
+  </div>
+  <div id="chatBody" class="chat-body">
+    <!-- Messages will appear here -->
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="userInput" placeholder="What are you looking for?" />
+    <button id="micBtn" class="icon-btn">
+      <!-- Google Mic Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24">
+        <path d="M480-480q-33 0-56.5-23.5T400-560v-240q0-33 23.5-56.5T480-880q33 0 56.5 23.5T560-800v240q0 33-23.5 56.5T480-480Zm-40 240v-85q-66-11-108-62t-42-118h60q0 50 35 85t85 35q50 0 85-35t35-85h60q0 67-42 118t-108 62v85h120v60H320v-60h120Z"/>
+      </svg>
+    </button>
+    <button id="sendBtn" class="icon-btn">➤</button>
+  </div>
+</div>
+
+
+</body>
+<script src="script/script.js"></script>
+</html>

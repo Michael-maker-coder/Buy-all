@@ -1,0 +1,26 @@
+version: "3.0"
+intents:
+  - greet
+  - goodbye
+  - find_store
+  - ask_help
+
+entities:
+  - category
+  - attribute
+
+slots:
+  category:
+    type: text
+  attribute:
+    type: text
+
+responses:
+  utter_greet:
+    - text: "Hey — I can help you find stores. Ask me for e.g. 'luxury clothes' or 'Hot deals electronics stores'."
+
+  utter_goodbye:
+    - text: "Bye! pleaseome back if you need more stores recommendations."
+
+actions:
+  - action_recommend_stores

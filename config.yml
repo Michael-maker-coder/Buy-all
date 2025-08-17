@@ -1,0 +1,11 @@
+language: "en"
+
+pipeline:
+- name: WhitespaceTokenizer
+- name: RegexFeaturizer
+- name: CountVectorsFeaturizer
+- name: DIETClassifier
+  epochs: 40
+- name: EntitySynonymMapper
+- name: ResponseSelector
+assistant_id: 20250809-004630-horizontal-deal

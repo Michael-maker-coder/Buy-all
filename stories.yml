@@ -1,0 +1,8 @@
+version: "3.0"
+stories:
+- story: find stores path
+  steps:
+  - intent: find_store
+  - action: action_recommend_stores
+  - intent: find_hot_deals
+  - action: action_recommend_deals

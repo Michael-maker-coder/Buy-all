@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home</title>
+  <link rel="icon" href="images/flogo1.png" id="favicon">
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <header class="header">
+
+    <!-- Logo with animated side lines -->
+    <div class="logo-wrapper">
+      <a href="index.html"><div class="logo-container">
+        <img id="logo1" src="images/logo1.png" class="active-logo vibrating" alt="Logo 1">
+        <img id="logo2" src="images/logo2.png" class="vibrating" alt="Logo 2">
+      </div></a>
+    </div>
+
+  </header>
+
+<!-- Hero section -->
+<main> 
+  <section class="hero" id="heroSection">
+    <h1>Welcome to Buy-all</h1>
+    <p>Find all your favorite online stores in one place</p>
+    <a href="categories.html"><button>Start Shopping</button></a>
+  </section>
+
+<section class="featured-categories">
+  <h2 class="section-title">Featured Categories</h2>
+  <div id="category-card-container">
+    <a href="food.html" id="category-card">
+      <i class="fas fa-utensils"></i>
+      <p>Food</p>
+    </a>
+    <a href="clothes.html" id="category-card">
+      <i class="fas fa-tshirt"></i>
+      <p>Clothes</p>
+    </a>
+    <a href="cars.html" id="category-card">
+      <i class="fas fa-car"></i>
+      <p>Cars</p>
+    </a>
+    <a href="property.html" id="category-card">
+      <i class="fas fa-home"></i>
+      <p>Property</p>
+    </a>
+    <a href="categories.html" id="category-card">
+      <i class="fas fa-arrow-right"></i>
+      <p>More</p>
+    </a>
+  </div>
+
+
+  <!-- How it works -->
+  <h2 class="section-title">How it Works</h2>
+  <div class="how-it-works">
+    <div class="step">
+      <div class="step-icon">🤖</div>
+      <p>Discover Stores using AI</p>
+    </div>
+    <div class="step">
+      <div class="step-icon">🛒</div>
+      <p>Click & Shop</p>
+    </div>
+    <div class="step">
+      <div class="step-icon">❤️</div>
+      <p>Save your favorite stores</p>
+    </div>
+    <div class="step">
+      <div class="step-icon">🔥</div>
+      <p>Explore hot sales</p>
+    </div>
+
+  </div>
+</section>
+  <!-- Why use Buy-all -->
+  <section class="why-use">
+    <h2>Why use Buy-all?</h2>
+    <p>-Online stores in one platform🛒💪<br>
+      -AI shopping assistant for agile navigation🤖🚀<br>
+      -Explore deals across multiple online stores🔍💰<br>
+      -Save your favorite stores for quick access🔖🏃<br>
+      -Add unavailable stores for convenience💯😊</p>
+  </section>
+</main>
+<!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="index.html" class="nav-item active"><i class="fas fa-home"></i><span>HOME</span></a>
+    <a href="categories.html" class="nav-item"><i class="fas fa-th-list"></i><span>CATEGORIES</span></a>
+    <a href="search.html" class="nav-item"><i class="fas fa-search"></i><span>SEARCH</span></a>
+    <a href="profile.html" class="nav-item"><i class="fas fa-user"></i><span>YOU</span></a>
+  </nav>
+  
+  <!-- AI Button -->
+<button id="aiButton" class="ai-btn"><i class="fas fa-robot"></i></button>
+
+<!-- AI Panel -->
+<div id="aiPanel" class="ai-panel">
+  <div class="ai-header">
+    <span>AI Shopping Assistant</span>
+    <button id="closeAiPanel" class="close-btn">&times;</button>
+  </div>
+  <div id="chatBody" class="chat-body">
+    <!-- Messages will appear here -->
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="userInput" placeholder="What are you looking for?" />
+    <button id="micBtn" class="icon-btn">
+      <!-- Google Mic Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24">
+        <path d="M480-480q-33 0-56.5-23.5T400-560v-240q0-33 23.5-56.5T480-880q33 0 56.5 23.5T560-800v240q0 33-23.5 56.5T480-480Zm-40 240v-85q-66-11-108-62t-42-118h60q0 50 35 85t85 35q50 0 85-35t35-85h60q0 67-42 118t-108 62v85h120v60H320v-60h120Z"/>
+      </svg>
+    </button>
+    <button id="sendBtn" class="icon-btn">➤</button>
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+<script src="script/script.js"></script>
+</body>
+</html>
